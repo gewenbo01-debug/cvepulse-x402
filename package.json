@@ -1,0 +1,30 @@
+{
+  "name": "cvepulse-x402",
+  "version": "1.0.0",
+  "description": "Zero-API-key CISA KEV Active Exploitation, FIRST EPSS Exploit Probability, NVD CVSS & OSV Patch Triage API via Base USDC x402 & MCP.",
+  "type": "module",
+  "main": "server.js",
+  "bin": {
+    "cvepulse-x402": "bin/cli.mjs"
+  },
+  "scripts": {
+    "start": "node server.js",
+    "test": "node test/verify.mjs"
+  },
+  "keywords": [
+    "cve",
+    "epss",
+    "cisa-kev",
+    "nvd",
+    "osv",
+    "vulnerability-triage",
+    "devsecops",
+    "soc2",
+    "appsec",
+    "ai-agent",
+    "mcp",
+    "x402",
+    "usdc"
+  ],
+  "license": "MIT"
+}
