@@ -418,8 +418,8 @@ export async function routeRequest(req, res) {
           "Filter live CISA Known Exploited Vulnerabilities by vendor, product, ransomware campaign & recency with EPSS scores ($0.003 Base USDC)",
         bazaarMeta: {
           method: req.method === "POST" ? "POST" : "GET",
-          queryParams: { vendor: "", product: "", ransomwareOnly: "true", days: "90", limit: "15" },
-          bodyParams: { vendor: "", product: "", ransomwareOnly: "true", days: "90", limit: "15" },
+          queryParams: { vendor: "Apache", product: "Log4j2", ransomwareOnly: "true", days: "3650", limit: "10" },
+          bodyParams: { vendor: "Apache", product: "Log4j2", ransomwareOnly: "true", days: "3650", limit: "10" },
           outputExample: getSampleKev(),
         },
         validateInput: () => {
