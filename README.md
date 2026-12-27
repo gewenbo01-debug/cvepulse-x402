@@ -1,5 +1,7 @@
 # CVEPulse x402 · CISA KEV, FIRST EPSS, NVD CVSS & OSV Patch Triage API
 
+[![Indexed on TensorBlock MCP Index](https://mcp-index.tensorblock.co/v1/servers/github-gewenbo01-debug-cvepulse-x402-cbba3489/badge.svg)](https://www.tensorblock.co/mcp/servers/github-gewenbo01-debug-cvepulse-x402-cbba3489)
+
 Zero-API-key vulnerability exploitability and SOC2 SLA triage API for AI agents and DevSecOps pipelines via **Base USDC x402** and **Streamable HTTP / stdio MCP**.
 
 ## Links
